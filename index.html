@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="quote-app">
+    <h1>Random Quote Generator</h1>
+
+    <section class="quote-box" aria-live="polite">
+      <p id="quote" class="quote-text">Loading quote...</p>
+      <p id="author" class="quote-author"></p>
+    </section>
+
+    <label class="filter-label" for="category-select">Category</label>
+    <select id="category-select" class="category-select">
+      <option value="all">All</option>
+    </select>
+
+    <div class="button-row">
+      <button id="new-quote-btn" type="button">New Quote</button>
+      <button id="copy-quote-btn" type="button">Copy Quote</button>
+      <button id="tweet-quote-btn" type="button">Tweet Quote</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
